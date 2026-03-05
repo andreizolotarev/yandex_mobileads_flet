@@ -1,0 +1,7 @@
+site_name: FletYandexMobileads
+
+theme:
+  name: "material"
+
+plugins:
+  - mkdocstrings

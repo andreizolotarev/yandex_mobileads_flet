@@ -1,0 +1,22 @@
+name: flet_yandex_mobileads
+description: Flet FletYandexMobileads control
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: ">=1.17.0"
+
+dependencies:
+  flet: ^0.81.0
+  flutter:
+    sdk: flutter
+  yandex_mobileads: ^7.18.0
+
+  # your dependencies here
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
